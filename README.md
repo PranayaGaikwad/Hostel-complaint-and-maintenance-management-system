@@ -1,2 +1,2 @@
-# Hostel-complaint-and-maintenance-management-system
+# Hostel-complaint-management-system
 Java project
